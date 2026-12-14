@@ -1,6 +1,8 @@
-# Brain Tumor Detection, Classification & MRI Segmentation
+# Brainybeam Internship — Brain Tumor Detection, Classification & MRI Segmentation
 
-**Week 01 — Dataset Inventory & Audit**
+> Repository for weekly internship tasks at **Brainybeam Info-Tech Pvt. Ltd.**
+
+## Week 01 — Dataset Inventory & Audit
 
 - Standalone notebook: [`week01_dataset_audit.ipynb`](week01_dataset_audit.ipynb)
 - Manifest: [`outputs/manifest.csv`](outputs/manifest.csv) (`file_path`, `patient_id`, `tumor_type`, `slice_count`, `mask_path`)
