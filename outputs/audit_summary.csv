@@ -1,0 +1,5 @@
+tumor_type,total_scans,excluded_scans,usable_scans,total_patients,usable_patients,min_slices_patient,avg_slices_patient,max_slices_patient,median_tumor_area_pct
+meningioma,708,0,708,82,82,1,8.6,21,1.52
+glioma,1426,0,1426,89,89,2,16.0,38,1.83
+pituitary,930,15,915,62,61,1,15.0,25,0.67
+TOTAL,3064,15,3049,233,232,1,13.1,38,1.29
