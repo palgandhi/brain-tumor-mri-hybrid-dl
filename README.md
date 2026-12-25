@@ -2,6 +2,8 @@
 
 > Repository for weekly internship tasks at **Brainybeam Info-Tech Pvt. Ltd.**
 
+---
+
 ## Week 01 — Dataset Inventory & Audit
 
 - Standalone notebook: [`week01_dataset_audit.ipynb`](week01_dataset_audit.ipynb)
@@ -9,17 +11,23 @@
 - Exclusions: [`outputs/exclusions.csv`](outputs/exclusions.csv)
 - Audit summary: [`outputs/audit_summary.csv`](outputs/audit_summary.csv)
 
-### Verification Checks
-- **Patient identifiers & labels:** 0 missing patient IDs, 0 unknown labels, 0 patients with conflicting tumor types.
-- **Duplicate check:** 0 exact duplicate MRI slices across all 3,064 scans.
-- **Image–mask alignment:** 100% mask coverage (`3,064 / 3,064`), max `tumorBorder` vs. `tumorMask` bounding-box offset `3.73 px` (`<= 5.0 px` threshold).
-- **Exclusions:** 15 `pituitary` slices (patient `108931`) excluded for non-standard `256 x 256` resolution.
-
-## Usable Counts per Category
-
 | Tumor Type | Total Scans | Excluded | Usable Scans | Usable Patients | Avg Slices / Patient | Median Tumor Area (%) |
 |---|---:|---:|---:|---:|---:|---:|
 | `meningioma` | 708 | 0 | 708 | 82 | 8.6 | 1.52% |
 | `glioma` | 1,426 | 0 | 1,426 | 89 | 16.0 | 1.83% |
 | `pituitary` | 930 | 15 | 915 | 61 | 15.0 | 0.67% |
 | **Total** | **3,064** | **15** | **3,049** | **232** | **13.1** | **1.29%** |
+
+---
+
+## Week 02 — Patient-Disjoint Splits, Resizing, Normalization & Augmentation
+
+- Standalone notebook: [`week02_preprocessing_and_splits.ipynb`](week02_preprocessing_and_splits.ipynb)
+- Patient-disjoint split manifests (`0` overlapping patients across splits):
+  - [`outputs/week02/train_manifest.csv`](outputs/week02/train_manifest.csv) — **2,087** slices (**162** patients)
+  - [`outputs/week02/val_manifest.csv`](outputs/week02/val_manifest.csv) — **488** slices (**35** patients)
+  - [`outputs/week02/test_manifest.csv`](outputs/week02/test_manifest.csv) — **474** slices (**35** patients)
+- Train-only normalization stats (`mean=0.156354`, `std=0.165471`): [`outputs/week02/norm_stats.json`](outputs/week02/norm_stats.json)
+- Verification plots:
+  - [`outputs/week02/intensity_normalization.png`](outputs/week02/intensity_normalization.png)
+  - [`outputs/week02/before_after_grid.png`](outputs/week02/before_after_grid.png)

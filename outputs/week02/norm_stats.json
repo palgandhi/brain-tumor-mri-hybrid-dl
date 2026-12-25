@@ -1,0 +1,15 @@
+{
+  "fit_split": "train",
+  "num_train_scans": 2087,
+  "image_size": [
+    256,
+    256
+  ],
+  "scale_range": [
+    0.0,
+    1.0
+  ],
+  "train_mean": 0.156354,
+  "train_std": 0.165471,
+  "seed": 42
+}
