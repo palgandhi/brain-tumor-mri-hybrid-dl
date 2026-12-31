@@ -31,3 +31,17 @@
 - Verification plots:
   - [`outputs/week02/intensity_normalization.png`](outputs/week02/intensity_normalization.png)
   - [`outputs/week02/before_after_grid.png`](outputs/week02/before_after_grid.png)
+
+---
+
+## Week 03 — EDA, Scanner Variation & Anomaly Review
+
+- Standalone notebook: [`week03_eda_and_anomalies.ipynb`](week03_eda_and_anomalies.ipynb)
+- Per-slice metrics & documented decisions:
+  - [`outputs/week03/slice_stats.csv`](outputs/week03/slice_stats.csv)
+  - [`outputs/week03/sampling_decisions.md`](outputs/week03/sampling_decisions.md)
+- Plots:
+  - [`outputs/week03/class_counts.png`](outputs/week03/class_counts.png)
+  - [`outputs/week03/mask_area_histograms.png`](outputs/week03/mask_area_histograms.png)
+  - [`outputs/week03/scanner_intensity_distributions.png`](outputs/week03/scanner_intensity_distributions.png)
+  - [`outputs/week03/representative_and_outliers.png`](outputs/week03/representative_and_outliers.png)
